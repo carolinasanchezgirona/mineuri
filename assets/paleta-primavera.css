@@ -162,8 +162,8 @@ body,.hero,.store-headline,.store-results{background:#FAF9F5}
 @media(prefers-reduced-motion:reduce){.mineuri-featured-card{transition:none}}
 
 /* Spring Meadow · November 2026 */
-:root{--spring-herald:#A36361;--spring-olive:#88895B;--spring-horizon:#558E9B;--spring-lavender:#A386A9;--spring-terracotta:#C96349;--spring-green:#84A48B;--spring-neptune:#7BB2BA;--spring-rose:#EB9B88;--spring-tangerine:#F79E70;--spring-mint:#AECBB8;--spring-dewpoint:#C1D8DF;--spring-fairytale:#F9D0CD;--spring-buttercup:#E7C878;--spring-pancake:#FBD487;--spring-wisteria:#C6B3CA;--spring-tumbleweed:#D1A996;--brand:#784947;--coral:#A36361;--teal:#558E9B;--olive:#AECBB8;--peach:#F9D0CD}
-.site-header::after{background:linear-gradient(90deg,#A36361 0 12.5%,#88895B 12.5% 25%,#558E9B 25% 37.5%,#A386A9 37.5% 50%,#C96349 50% 62.5%,#84A48B 62.5% 75%,#EB9B88 75% 87.5%,#E7C878 87.5% 100%)!important}
+:root{--spring-herald:#A36361;--spring-olive:#88895B;--spring-horizon:#558E9B;--spring-lavender:#A386A9;--spring-terracotta:#F38C72;--spring-green:#84A48B;--spring-neptune:#7BB2BA;--spring-rose:#EB9B88;--spring-tangerine:#F79E70;--spring-mint:#AECBB8;--spring-dewpoint:#C1D8DF;--spring-fairytale:#F9D0CD;--spring-buttercup:#E7C878;--spring-pancake:#FBD487;--spring-wisteria:#C6B3CA;--spring-tumbleweed:#D1A996;--brand:#784947;--coral:#A36361;--teal:#558E9B;--olive:#AECBB8;--peach:#F9D0CD}
+.site-header::after{background:linear-gradient(90deg,#A36361 0 12.5%,#88895B 12.5% 25%,#558E9B 25% 37.5%,#A386A9 37.5% 50%,#F38C72 50% 62.5%,#84A48B 62.5% 75%,#EB9B88 75% 87.5%,#E7C878 87.5% 100%)!important}
 .store-cover.purple,.course-cover.tone-lilac,.eco-lavender{background:var(--spring-wisteria)}
 .store-cover.mint,.course-cover.tone-mint{background:var(--spring-mint)}
 .store-cover.green,.course-cover.tone-olive{background:var(--spring-green)}
@@ -178,16 +178,16 @@ body,.hero,.store-headline,.store-results{background:#FAF9F5}
 .action--cream{background:var(--paper);color:var(--ink);border-color:var(--paper)}
 
 /* Spring Meadow editorial · surfaces and accessible controls */
-:root{--paper:#FAF9F5;--ink:#2869A6;--brand:#A34B36;--brand-dark:#873D2D;--navy:#454A32;--line:#D5DCD1;--muted:#475E60}
+:root{--paper:#FAF9F5;--ink:#2869A6;--brand:#F38C72;--brand-dark:#E9785E;--navy:#454A32;--line:#D5DCD1;--muted:#475E60}
 .site-header{background:#FAF9F5;border-bottom:1px solid #AECBB8}
 .site-header::after{display:none!important}
 .site-header .brand{color:#2869A6}
 .brand-mark,.site-header .brand-mark,.site-footer .brand-mark{background-image:url("./mineuri-icon.svg?v=spring-meadow-2")!important}
-.site-header .nav-links a.nav-cta,.site-header .nav-links a.nav-cta[aria-current="page"],.store-hero-actions .action,.store-product .store-product-foot>.store-download-link,.store-detail-dialog .store-download-link,.action:not(.action--light):not(.action--cream){background:#A34B36!important;border-color:#A34B36!important;color:#fff!important}
-.site-header .nav-links a.nav-cta:hover,.store-hero-actions .action:hover,.store-product .store-product-foot>.store-download-link:hover,.store-detail-dialog .store-download-link:hover,.action:not(.action--light):not(.action--cream):hover{background:#873D2D!important;border-color:#873D2D!important;color:#fff!important}
+.site-header .nav-links a.nav-cta,.site-header .nav-links a.nav-cta[aria-current="page"],.store-hero-actions .action,.store-product .store-product-foot>.store-download-link,.store-detail-dialog .store-download-link,.action:not(.action--light):not(.action--cream){background:#F38C72!important;border-color:#F38C72!important;color:#fff!important}
+.site-header .nav-links a.nav-cta:hover,.store-hero-actions .action:hover,.store-product .store-product-foot>.store-download-link:hover,.store-detail-dialog .store-download-link:hover,.action:not(.action--light):not(.action--cream):hover{background:#E9785E!important;border-color:#E9785E!important;color:#fff!important}
 .store-headline{background:linear-gradient(110deg,#FAF9F5 0%,#FAF9F5 45%,#F9D0CD 100%);border-bottom:1px solid #E5C6C1}
 .store-headline h1,.mineuri-intro h1{color:#2869A6}
-.store-headline h1 em,.store-hero-copy em,.accent{color:#914B3B!important}
+.store-headline h1 em,.store-hero-copy em,.accent{color:#C34F39!important}
 .store-hero-copy .eyebrow{color:#784947!important}
 .store-hero-photo img{border:5px solid #FAF9F5;box-shadow:0 10px 28px #78494715}
 .store-results{background:#E8F0E9}
@@ -200,8 +200,8 @@ body,.hero,.store-headline,.store-results{background:#FAF9F5}
 .store-tag.free{background:#AECBB8;color:#2869A6;border-color:#84A48B}
 .store-tag.upcoming{background:#F9D0CD;color:#784947}
 .store-input,.store-select{border-color:#88895B}
-.store-choice input{accent-color:#A34B36}
-.store-reset{color:#873D2D}
+.store-choice input{accent-color:#F38C72}
+.store-reset{color:#E9785E}
 .school-bottom,.resource-strip{background:#AECBB8}
 .mineuri-featured{background:#F0E9F2}
 #sobre-mineuri{background:#F9D0CD}
@@ -232,7 +232,7 @@ h1,h2,h3,.display{font-weight:700;letter-spacing:-.045em}
 .store-headline h1 em,.accent{font-style:normal}
 .site-header .brand,.site-footer .brand{font-family:var(--font-title)!important;font-weight:800;font-size:clamp(29px,3vw,38px);letter-spacing:-.075em;gap:0;color:#2869A6!important;line-height:1.1}
 .site-header .brand-mark,.site-footer .brand-mark{display:none!important}
-.site-header .brand::after,.site-footer .brand::after{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#C96349;margin-left:4px;align-self:flex-start;margin-top:5px;box-shadow:10px 4px 0 #84A48B,18px 12px 0 #A386A9}
+.site-header .brand::after,.site-footer .brand::after{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#F38C72;margin-left:4px;align-self:flex-start;margin-top:5px;box-shadow:10px 4px 0 #84A48B,18px 12px 0 #A386A9}
 .site-header .brand,.site-footer .brand{padding-right:25px}
 
 /* Restore the M symbol with Spring Meadow colors; monochrome wordmark */
@@ -252,3 +252,8 @@ h1,h2,h3,.display{font-weight:700;letter-spacing:-.045em}
 
 /* Rounded, expressive Mineuri wordmark; independent of site typography */
 .site-header .brand,.site-footer .brand{font-family:"Nunito",Arial,sans-serif!important;font-weight:900;letter-spacing:-.055em;font-size:clamp(30px,3vw,39px);line-height:1.1}
+
+/* Bright coral controls: dark lettering maintains contrast on the lighter accent. */
+.site-header .nav-links a.nav-cta,.site-header .nav-links a.nav-cta[aria-current="page"],.store-hero-actions .action,.store-product .store-product-foot>.store-download-link,.store-detail-dialog .store-download-link,.action:not(.action--light):not(.action--cream){color:#39251F!important}
+.site-header .nav-links a.nav-cta:hover,.store-hero-actions .action:hover,.store-product .store-product-foot>.store-download-link:hover,.store-detail-dialog .store-download-link:hover,.action:not(.action--light):not(.action--cream):hover{color:#39251F!important}
+.store-reset{color:#A74332}
