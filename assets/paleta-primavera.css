@@ -208,3 +208,15 @@ body,.hero,.store-headline,.store-results{background:#FAF9F5}
 .site-footer p,.site-footer .footer-small,.site-footer .footer-label{color:#E8EDDD!important}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline-color:#376574}
 @media(max-width:720px){.store-headline{background:linear-gradient(160deg,#FAF9F5 35%,#F9D0CD 100%)}}
+
+/* White canvas · Spring Meadow brand accents */
+:root{--paper:#FFFFFF;--white:#FFFFFF}
+body,.site-header,.hero,.store-headline,.store-results,.store-filters,.mineuri-intro,.mineuri-featured,#sobre-mineuri,.section,.section--white,.school-bottom,.eco-hero,.eco-filter,.eco-feature{background:#FFFFFF!important}
+.site-header,.store-headline{border-color:#E7E8E3}
+.store-hero-photo img{border-color:#FFFFFF}
+.site-header .brand-mark,.brand-mark,.site-footer .brand-mark{background-image:url("./mineuri-icon.svg?v=spring-meadow-3")!important}
+.site-header .brand{color:#376574}
+.site-footer,.feature-school{background:#FFFFFF!important;color:#304F57;border-top:1px solid #E7E8E3}
+.site-footer a,.site-footer .brand,.site-footer p,.site-footer .footer-small,.site-footer .footer-label{color:#304F57!important}
+.site-footer .footer-small{border-color:#E7E8E3}
+.feature-school .lead,.feature-school .eyebrow{color:#475E60!important}
