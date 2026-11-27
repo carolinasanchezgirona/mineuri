@@ -269,3 +269,22 @@ h1,h2,h3,.display{font-weight:700;letter-spacing:-.045em}
 /* Original cover illustration: no photo frame, crop or background. */
 .store-hero-photo.store-hero-illustration{width:100%;max-width:none;margin:0}
 .store-hero-photo.store-hero-illustration img{display:block;width:100%;height:auto;aspect-ratio:960/700;object-fit:contain;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;max-height:530px}
+
+/* Approved editorial cover: live HTML copy, right-hand crop of the artwork. */
+.mineuri-editorial-hero{position:relative;isolation:isolate;overflow:hidden;padding:clamp(42px,5vw,78px) 0 clamp(52px,6vw,90px)}
+.mineuri-editorial-hero .store-hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(26px,4vw,62px)}
+.mineuri-editorial-hero .store-hero-copy{position:relative;z-index:1}
+.mineuri-editorial-hero .store-hero-copy h1{font-size:clamp(40px,4.6vw,72px);line-height:1.08;max-width:none;margin:19px 0 23px}
+.mineuri-editorial-hero .store-hero-copy h1 em{font-weight:inherit}
+.mineuri-editorial-hero .store-hero-lead{max-width:520px;font-size:clamp(16px,1.35vw,19px)}
+.mineuri-hero-domains{list-style:none;margin:27px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));max-width:520px}
+.mineuri-hero-domains li{display:flex;flex-direction:column;align-items:center;text-align:center;gap:9px;padding:0 6px;font-size:11px;line-height:1.25;color:#2869A6;font-weight:600}
+.mineuri-hero-domains li+li{border-left:1px solid #F9D0CD}
+.mineuri-hero-domains svg{width:30px;height:30px;color:#F38C72}
+.mineuri-editorial-hero .store-hero-actions{margin-top:32px}
+.mineuri-editorial-hero .store-hero-actions .action{border-radius:999px;padding:14px 26px;gap:12px}
+.mineuri-editorial-photo{width:100%;max-width:none;margin:0;min-width:0}
+.mineuri-editorial-crop{position:relative;width:100%;aspect-ratio: .98;overflow:hidden;border-radius:22px;background:#fff}
+.mineuri-editorial-photo .mineuri-editorial-crop img{position:absolute;top:0;right:0;width:auto!important;max-width:none!important;height:100%!important;aspect-ratio:auto;object-fit:contain;display:block;border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important}
+@media(max-width:800px){.mineuri-editorial-hero .store-hero-grid{grid-template-columns:1fr;gap:30px}.mineuri-editorial-photo{max-width:590px}.mineuri-editorial-crop{aspect-ratio:.98}.mineuri-editorial-hero .store-hero-copy h1{font-size:clamp(42px,9vw,64px)}}
+@media(max-width:380px){.mineuri-hero-domains li{font-size:10px;padding:0 3px}.mineuri-hero-domains svg{width:24px;height:24px}}
