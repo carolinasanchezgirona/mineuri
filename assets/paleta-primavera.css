@@ -265,3 +265,7 @@ h1,h2,h3,.display{font-weight:700;letter-spacing:-.045em}
 /* Use the approved luminous coral in prominent headings, not the old dark terracotta. */
 .store-headline h1 em,.store-hero-copy em,.accent,.mineuri-intro h1 .accent{color:#F38C72!important}
 .store-hero-copy .eyebrow,.store-toolbar .eyebrow,.eyebrow{color:#A74332!important}
+
+/* Original cover illustration: no photo frame, crop or background. */
+.store-hero-photo.store-hero-illustration{width:100%;max-width:none;margin:0}
+.store-hero-photo.store-hero-illustration img{display:block;width:100%;height:auto;aspect-ratio:960/700;object-fit:contain;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;max-height:530px}
