@@ -233,3 +233,9 @@ h1,h2,h3,.display{font-weight:700;letter-spacing:-.045em}
 .site-header .brand-mark,.site-footer .brand-mark{display:none!important}
 .site-header .brand::after,.site-footer .brand::after{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#C96349;margin-left:4px;align-self:flex-start;margin-top:5px;box-shadow:10px 4px 0 #84A48B,18px 12px 0 #A386A9}
 .site-header .brand,.site-footer .brand{padding-right:25px}
+
+/* Restore the M symbol with Spring Meadow colors; monochrome wordmark */
+.site-header .brand,.site-footer .brand{gap:10px;padding-right:0;color:#304F57!important}
+.site-header .brand::after,.site-footer .brand::after{display:none!important}
+.site-header .brand-mark,.site-footer .brand-mark{display:inline-block!important;background-image:url("./mineuri-icon.svg?v=spring-meadow-5")!important;background-size:contain!important;background-repeat:no-repeat!important;width:42px!important;height:42px!important;flex:0 0 42px!important;border-radius:0!important}
+@media(max-width:720px){.site-header .brand-mark{width:36px!important;height:36px!important;flex-basis:36px!important}}
