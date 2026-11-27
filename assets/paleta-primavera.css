@@ -174,3 +174,37 @@ body,.hero,.store-headline,.store-results{background:#FAF9F5}
 .site-footer .brand{color:#FAF9F5}
 .feature-school .eyebrow{color:var(--spring-pancake)!important}
 .action--cream{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+
+/* Spring Meadow editorial · surfaces and accessible controls */
+:root{--paper:#FAF9F5;--ink:#304F57;--brand:#A34B36;--brand-dark:#873D2D;--navy:#454A32;--line:#D5DCD1;--muted:#475E60}
+.site-header{background:#FAF9F5;border-bottom:1px solid #AECBB8}
+.site-header::after{display:none!important}
+.site-header .brand{color:#376574}
+.brand-mark,.site-header .brand-mark,.site-footer .brand-mark{background-image:url("./mineuri-icon.svg?v=spring-meadow-2")!important}
+.site-header .nav-links a.nav-cta,.site-header .nav-links a.nav-cta[aria-current="page"],.store-hero-actions .action,.store-product .store-product-foot>.store-download-link,.store-detail-dialog .store-download-link,.action:not(.action--light):not(.action--cream){background:#A34B36!important;border-color:#A34B36!important;color:#fff!important}
+.site-header .nav-links a.nav-cta:hover,.store-hero-actions .action:hover,.store-product .store-product-foot>.store-download-link:hover,.store-detail-dialog .store-download-link:hover,.action:not(.action--light):not(.action--cream):hover{background:#873D2D!important;border-color:#873D2D!important;color:#fff!important}
+.store-headline{background:linear-gradient(110deg,#FAF9F5 0%,#FAF9F5 45%,#F9D0CD 100%);border-bottom:1px solid #E5C6C1}
+.store-headline h1,.mineuri-intro h1{color:#376574}
+.store-headline h1 em,.store-hero-copy em,.accent{color:#914B3B!important}
+.store-hero-copy .eyebrow{color:#784947!important}
+.store-hero-photo img{border:5px solid #FAF9F5;box-shadow:0 10px 28px #78494715}
+.store-results{background:#E8F0E9}
+.store-filters{background:#FAF9F5;border-color:#AECBB8;border-top:5px solid #84A48B}
+.store-toolbar h2,.store-filters h2{color:#376574}
+.store-toolbar .eyebrow{color:#784947!important}
+.store-product{background:#fff;border-color:#C9D8CD}
+.store-product:hover{border-color:#84A48B}
+.store-cover.purple{background:#C6B3CA}.store-cover.mint{background:#AECBB8}.store-cover.blue{background:#C1D8DF}.store-cover.green{background:#84A48B}.store-cover.yellow{background:#FBD487}
+.store-tag.free{background:#AECBB8;color:#304F57;border-color:#84A48B}
+.store-tag.upcoming{background:#F9D0CD;color:#784947}
+.store-input,.store-select{border-color:#88895B}
+.store-choice input{accent-color:#A34B36}
+.store-reset{color:#873D2D}
+.school-bottom,.resource-strip{background:#AECBB8}
+.mineuri-featured{background:#F0E9F2}
+#sobre-mineuri{background:#F9D0CD}
+.site-footer,.feature-school{background:#454A32;color:#FAF9F5}
+.site-footer a,.site-footer .brand{color:#FAF9F5}
+.site-footer p,.site-footer .footer-small,.site-footer .footer-label{color:#E8EDDD!important}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline-color:#376574}
+@media(max-width:720px){.store-headline{background:linear-gradient(160deg,#FAF9F5 35%,#F9D0CD 100%)}}
