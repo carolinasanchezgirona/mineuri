@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
 /* Mineuri · nueva identidad cromática */
 :root{--paper:#FAF9F5;--white:#fff;--ink:#304F57;--muted:#475E60;--brand:#A386A9;--brand-dark:#784947;--coral:#F9D0CD;--coral-dark:#784947;--line:#DFE4DA;--sea:#C1D8DF;--olive:#88895B;--peach:#F9D0CD;--navy:#304F57;--teal:#7BB2BA;--yellow:#E7C878;--forest:#475E60}
 body{background:#FAF9F5;color:#304F57}
@@ -220,3 +221,15 @@ body,.site-header,.hero,.store-headline,.store-results,.store-filters,.mineuri-i
 .site-footer a,.site-footer .brand,.site-footer p,.site-footer .footer-small,.site-footer .footer-label{color:#304F57!important}
 .site-footer .footer-small{border-color:#E7E8E3}
 .feature-school .lead,.feature-school .eyebrow{color:#475E60!important}
+
+/* Mineuri · clean typographic identity */
+:root{--font-body:"Manrope",Arial,sans-serif;--font-title:"Manrope",Arial,sans-serif}
+body,button,input,select,textarea{font-family:var(--font-body)!important}
+h1,h2,h3,h4,h5,h6,.display,.brand,.store-product-title,.store-toolbar h2,.course-cover strong,.cover-glyph,.syllabus summary{font-family:var(--font-title)!important}
+h1,h2,h3,.display{font-weight:700;letter-spacing:-.045em}
+.store-headline h1{font-weight:750;letter-spacing:-.055em}
+.store-headline h1 em,.accent{font-style:normal}
+.site-header .brand,.site-footer .brand{font-family:var(--font-title)!important;font-weight:800;font-size:clamp(29px,3vw,38px);letter-spacing:-.075em;gap:0;color:#304F57!important;line-height:1.1}
+.site-header .brand-mark,.site-footer .brand-mark{display:none!important}
+.site-header .brand::after,.site-footer .brand::after{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#C96349;margin-left:4px;align-self:flex-start;margin-top:5px;box-shadow:10px 4px 0 #84A48B,18px 12px 0 #A386A9}
+.site-header .brand,.site-footer .brand{padding-right:25px}
