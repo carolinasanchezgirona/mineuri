@@ -288,3 +288,6 @@ h1,h2,h3,.display{font-weight:700;letter-spacing:-.045em}
 .mineuri-editorial-photo .mineuri-editorial-crop img{position:absolute;top:0;right:0;width:auto!important;max-width:none!important;height:100%!important;aspect-ratio:auto;object-fit:contain;display:block;border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important}
 @media(max-width:800px){.mineuri-editorial-hero .store-hero-grid{grid-template-columns:1fr;gap:30px}.mineuri-editorial-photo{max-width:590px}.mineuri-editorial-crop{aspect-ratio:.98}.mineuri-editorial-hero .store-hero-copy h1{font-size:clamp(42px,9vw,64px)}}
 @media(max-width:380px){.mineuri-hero-domains li{font-size:10px;padding:0 3px}.mineuri-hero-domains svg{width:24px;height:24px}}
+
+/* Exact approved coral for editorial eyebrow labels. */
+.eyebrow,.store-hero-copy .eyebrow,.store-toolbar .eyebrow,.mineuri-editorial-hero .store-hero-copy .eyebrow{color:#F38C72!important}
