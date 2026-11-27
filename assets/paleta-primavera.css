@@ -244,3 +244,7 @@ h1,h2,h3,.display{font-weight:700;letter-spacing:-.045em}
 .site-header .brand,.site-footer .brand{gap:9px;font-weight:800;letter-spacing:-.065em;color:#304F57!important}
 .site-header .brand-mark,.site-footer .brand-mark{background-image:url("./mineuri-icon.svg?v=logo-option-1")!important;width:52px!important;height:45px!important;flex:0 0 52px!important}
 @media(max-width:720px){.site-header .brand-mark{width:43px!important;height:37px!important;flex-basis:43px!important}}
+
+/* Remove inherited app-icon tile shadow and frame; transparent wordmark symbol */
+.brand-mark,.site-header .brand-mark,.site-footer .brand-mark{box-shadow:none!important;background-color:transparent!important;border:0!important;border-radius:0!important;outline:0;padding:0;filter:none!important;background-image:url("./mineuri-icon.svg?v=logo-option-1-transparent")!important}
+.brand-mark::before,.brand-mark::after{display:none!important}
