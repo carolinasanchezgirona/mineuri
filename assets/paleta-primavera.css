@@ -1,52 +1,52 @@
 @import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
 /* Mineuri · nueva identidad cromática */
-:root{--paper:#FAF9F5;--white:#fff;--ink:#304F57;--muted:#475E60;--brand:#A386A9;--brand-dark:#784947;--coral:#F9D0CD;--coral-dark:#784947;--line:#DFE4DA;--sea:#C1D8DF;--olive:#88895B;--peach:#F9D0CD;--navy:#304F57;--teal:#7BB2BA;--yellow:#E7C878;--forest:#475E60}
-body{background:#FAF9F5;color:#304F57}
+:root{--paper:#FAF9F5;--white:#fff;--ink:#2869A6;--muted:#475E60;--brand:#A386A9;--brand-dark:#784947;--coral:#F9D0CD;--coral-dark:#784947;--line:#DFE4DA;--sea:#C1D8DF;--olive:#88895B;--peach:#F9D0CD;--navy:#2869A6;--teal:#7BB2BA;--yellow:#E7C878;--forest:#475E60}
+body{background:#FAF9F5;color:#2869A6}
 .site-header{background:#FAF9F5;border-bottom:1px solid #DFE4DA}
 .site-header::after{background:linear-gradient(90deg,#FAF9F5 0 20%,#88895B 20% 40%,#F9D0CD 40% 60%,#C1D8DF 60% 80%,#7BB2BA 80% 100%)!important;height:3px}
-.mini-ribbon{background:#C1D8DF;color:#304F57;border-color:#DFE4DA}
-.brand{color:#304F57}
+.mini-ribbon{background:#C1D8DF;color:#2869A6;border-color:#DFE4DA}
+.brand{color:#2869A6}
 .brand-mark,.site-header .brand-mark,.site-footer .brand-mark{background-image:url("./mineuri-icon.svg")!important;background-size:cover!important;background-position:center!important;background-color:transparent!important;border:0!important;border-radius:12px!important}
 .brand-mark::after{display:none!important}
-.nav-links .nav-cta,.action{background:#304F57;border-color:#304F57;color:#FAF9F5}
+.nav-links .nav-cta,.action{background:#2869A6;border-color:#2869A6;color:#FAF9F5}
 .nav-links .nav-cta:hover,.action:hover{background:#784947;border-color:#784947;color:#fff}
-.action--light{background:transparent;color:#304F57}
-.action--light:hover{background:#304F57;color:#fff}
+.action--light{background:transparent;color:#2869A6}
+.action--light:hover{background:#2869A6;color:#fff}
 .eyebrow,.accent,.store-headline h1 em{color:#784947}
 .hero{background:#FAF9F5}.blob{background:#C1D8DF}
 .sheet--back{background:#C1D8DF}.sheet--small{background:#88895B}
 .paper-visual span:first-child{border-color:#F9D0CD}
 .paper-visual span:nth-child(2){background:#88895B}
 .paper-visual span:nth-child(3){background:#7BB2BA}
-.stamp{background:#F9D0CD;border-color:#A386A9;color:#304F57}
+.stamp{background:#F9D0CD;border-color:#A386A9;color:#2869A6}
 .section--white{background:#fff}
 .product-cover{background:#C1D8DF}
 .editorial-grid--two article:nth-child(2) .product-cover{background:#88895B}
 .resource-strip{background:#C1D8DF}
-.site-footer,.feature-school{background:#304F57;color:#FAF9F5}
+.site-footer,.feature-school{background:#2869A6;color:#FAF9F5}
 .site-footer a{color:#FAF9F5}.site-footer p,.footer-small{color:#C1D8DF!important}
 .store-headline{background:radial-gradient(ellipse at 90% 5%,#C1D8DF,transparent 50%),#FAF9F5}
 .store-headline::after{border-color:#F9D0CD;opacity:.24}
 .store-hero-copy em{color:#784947!important}
-.store-filters{background:#fff;border-color:#DFE4DA;box-shadow:0 8px 20px #304F570a}
-.store-product{background:#fff;border-color:#DFE4DA;box-shadow:0 7px 18px #304F570d}
-.store-product:hover{box-shadow:0 12px 24px #304F5715}
-.store-cover{color:#304F57}
+.store-filters{background:#fff;border-color:#DFE4DA;box-shadow:0 8px 20px #2869A60a}
+.store-product{background:#fff;border-color:#DFE4DA;box-shadow:0 7px 18px #2869A60d}
+.store-product:hover{box-shadow:0 12px 24px #2869A615}
+.store-cover{color:#2869A6}
 .store-cover.purple{background:#F9D0CD}.store-cover.mint{background:#C1D8DF}
 .store-cover.green{background:#AECBB8}.store-cover.yellow{background:#C1D8DF}.store-cover.blue{background:#C1D8DF}
 .store-tag{border-color:#DFE4DA;color:#475E60}
-.store-tag.free{color:#304F57;background:#E6EEE2;border-color:#88895B}
+.store-tag.free{color:#2869A6;background:#E6EEE2;border-color:#88895B}
 .store-tag.upcoming{color:#784947;background:#F9D0CD;border-color:#F9D0CD}
-.store-input,.store-select{background:#fff;color:#304F57;border-color:#88895B}
+.store-input,.store-select{background:#fff;color:#2869A6;border-color:#88895B}
 .store-choice input{accent-color:#784947}.store-reset{color:#784947}
-.store-audience-chip{border-color:#DFE4DA!important;background:#FAF9F5!important;color:#304F57!important}
+.store-audience-chip{border-color:#DFE4DA!important;background:#FAF9F5!important;color:#2869A6!important}
 .store-results,.eco-hero{background:#FAF9F5}
 .eco-lavender,.eco-yellow,.eco-poster{background:#C1D8DF}
 .eco-research-grid article:nth-child(2){background:#C1D8DF}
 .eco-research-grid article:nth-child(3){background:#88895B}
 .eco-filter,.eco-feature{background:#FAF9F5;border-color:#DFE4DA}
 .eco-avatar{background:#C1D8DF;color:#784947}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline-color:#304F57}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline-color:#2869A6}
 @media(max-width:680px){.site-header::after{height:2px}}
 
 /* Simplificación editorial de portada y catálogo, noviembre 2026 */
@@ -63,7 +63,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .store-headline h1{font-size:clamp(44px,4.4vw,65px);line-height:1.11;max-width:530px;margin:15px 0 22px}
 .store-headline p.store-hero-lead{font-size:clamp(15px,1.2vw,18px);line-height:1.7;max-width:470px;margin-bottom:0;color:#475E60}
 .store-hero-actions{margin-top:26px}
-.store-hero-actions .action{background:#304F57;border-color:#304F57;border-radius:8px;min-height:48px;padding:12px 22px;font-size:13px}
+.store-hero-actions .action{background:#2869A6;border-color:#2869A6;border-radius:8px;min-height:48px;padding:12px 22px;font-size:13px}
 .store-hero-actions .action:hover{background:#784947;border-color:#784947}
 .store-hero-photo img{height:clamp(290px,30vw,420px);border-radius:12px;box-shadow:none}
 .store-hero-photo figcaption{font-size:11px;line-height:1.5;color:#475E60;max-width:590px;margin-top:10px}
@@ -107,19 +107,19 @@ body,.hero,.store-headline,.store-results{background:#FAF9F5}
 .store-cover.yellow{background:#FBD487}
 .store-tag.free{background:#E6EEE2;border-color:#88895B}
 .store-tag.upcoming{background:#F9D0CD;border-color:#F9D0CD;color:#784947}
-.store-hero-actions .action,.store-product .store-product-foot>.store-download-link,.store-detail-dialog .store-download-link{background:#304F57;border-color:#304F57;color:#fff}
+.store-hero-actions .action,.store-product .store-product-foot>.store-download-link,.store-detail-dialog .store-download-link{background:#2869A6;border-color:#2869A6;color:#fff}
 .store-hero-actions .action:hover,.store-product .store-product-foot>.store-download-link:hover{background:#784947;border-color:#784947}
 .store-hero-photo img{box-shadow:none}
 .store-filters,.store-product{border-color:#DFE4DA}
 .store-hero-copy .eyebrow{color:#784947}
-.site-footer{background:#304F57}
+.site-footer{background:#2869A6}
 @media(max-width:720px){.site-header .brand-mark{border-radius:9px!important}}
 
 /* Portada editorial compacta: catálogo visible sin ilustraciones ficticias */
 .mineuri-intro{background:#FAF9F5;padding:clamp(60px,7vw,105px) 0 65px;border-bottom:1px solid #DFE4DA}
 .mineuri-intro-inner{max-width:1170px}
 .mineuri-intro .eyebrow{display:block;margin-bottom:21px;letter-spacing:.16em}
-.mineuri-intro h1{font-size:clamp(48px,5.9vw,84px);line-height:1.075;letter-spacing:-.055em;max-width:900px;margin:0 0 23px;color:#304F57}
+.mineuri-intro h1{font-size:clamp(48px,5.9vw,84px);line-height:1.075;letter-spacing:-.055em;max-width:900px;margin:0 0 23px;color:#2869A6}
 .mineuri-intro h1 .accent{font-weight:500}
 .mineuri-intro p{font-size:clamp(16px,1.5vw,20px);line-height:1.65;color:#475E60;max-width:670px;margin:0 0 29px}
 .mineuri-intro .action{border-radius:8px;padding:12px 22px;min-height:48px}
@@ -128,13 +128,13 @@ body,.hero,.store-headline,.store-results{background:#FAF9F5}
 .mineuri-featured-head h2{font-size:clamp(33px,3.8vw,49px);margin:8px 0 0;line-height:1.15}
 .mineuri-all-link{font-size:14px;font-weight:700;text-underline-offset:5px;white-space:nowrap}
 .mineuri-featured-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.mineuri-featured-card{display:grid;grid-template-columns:minmax(140px,.8fr) minmax(0,1.2fr);min-height:242px;text-decoration:none;color:#304F57;border:1px solid #DFE4DA;border-radius:15px;overflow:hidden;background:#fff;transition:transform .2s,border-color .2s}
+.mineuri-featured-card{display:grid;grid-template-columns:minmax(140px,.8fr) minmax(0,1.2fr);min-height:242px;text-decoration:none;color:#2869A6;border:1px solid #DFE4DA;border-radius:15px;overflow:hidden;background:#fff;transition:transform .2s,border-color .2s}
 .mineuri-featured-card:hover{transform:translateY(-3px);border-color:#7BB2BA}
 .mineuri-featured-art{position:relative;overflow:hidden;padding:22px;display:flex;flex-direction:column;justify-content:space-between}
 .mineuri-featured-art--rose{background:#F9D0CD}
 .mineuri-featured-art--blue{background:#C1D8DF}
-.mineuri-featured-mark{font-size:11px;letter-spacing:.17em;font-weight:800;color:#304F57}
-.mineuri-featured-pattern{align-self:flex-end;font-size:clamp(80px,9vw,145px);line-height:.8;font-family:var(--font-title);color:#304F57;opacity:.45}
+.mineuri-featured-mark{font-size:11px;letter-spacing:.17em;font-weight:800;color:#2869A6}
+.mineuri-featured-pattern{align-self:flex-end;font-size:clamp(80px,9vw,145px);line-height:.8;font-family:var(--font-title);color:#2869A6;opacity:.45}
 .mineuri-featured-copy{padding:26px 23px;display:flex;flex-direction:column;align-items:start}
 .mineuri-featured-meta{font-size:10px;text-transform:uppercase;letter-spacing:.1em;font-weight:800;color:#784947}
 .mineuri-featured-copy h3{font-size:clamp(23px,2.1vw,31px);line-height:1.13;margin:14px 0 10px}
@@ -177,26 +177,26 @@ body,.hero,.store-headline,.store-results{background:#FAF9F5}
 .action--cream{background:var(--paper);color:var(--ink);border-color:var(--paper)}
 
 /* Spring Meadow editorial · surfaces and accessible controls */
-:root{--paper:#FAF9F5;--ink:#304F57;--brand:#A34B36;--brand-dark:#873D2D;--navy:#454A32;--line:#D5DCD1;--muted:#475E60}
+:root{--paper:#FAF9F5;--ink:#2869A6;--brand:#A34B36;--brand-dark:#873D2D;--navy:#454A32;--line:#D5DCD1;--muted:#475E60}
 .site-header{background:#FAF9F5;border-bottom:1px solid #AECBB8}
 .site-header::after{display:none!important}
-.site-header .brand{color:#376574}
+.site-header .brand{color:#2869A6}
 .brand-mark,.site-header .brand-mark,.site-footer .brand-mark{background-image:url("./mineuri-icon.svg?v=spring-meadow-2")!important}
 .site-header .nav-links a.nav-cta,.site-header .nav-links a.nav-cta[aria-current="page"],.store-hero-actions .action,.store-product .store-product-foot>.store-download-link,.store-detail-dialog .store-download-link,.action:not(.action--light):not(.action--cream){background:#A34B36!important;border-color:#A34B36!important;color:#fff!important}
 .site-header .nav-links a.nav-cta:hover,.store-hero-actions .action:hover,.store-product .store-product-foot>.store-download-link:hover,.store-detail-dialog .store-download-link:hover,.action:not(.action--light):not(.action--cream):hover{background:#873D2D!important;border-color:#873D2D!important;color:#fff!important}
 .store-headline{background:linear-gradient(110deg,#FAF9F5 0%,#FAF9F5 45%,#F9D0CD 100%);border-bottom:1px solid #E5C6C1}
-.store-headline h1,.mineuri-intro h1{color:#376574}
+.store-headline h1,.mineuri-intro h1{color:#2869A6}
 .store-headline h1 em,.store-hero-copy em,.accent{color:#914B3B!important}
 .store-hero-copy .eyebrow{color:#784947!important}
 .store-hero-photo img{border:5px solid #FAF9F5;box-shadow:0 10px 28px #78494715}
 .store-results{background:#E8F0E9}
 .store-filters{background:#FAF9F5;border-color:#AECBB8;border-top:5px solid #84A48B}
-.store-toolbar h2,.store-filters h2{color:#376574}
+.store-toolbar h2,.store-filters h2{color:#2869A6}
 .store-toolbar .eyebrow{color:#784947!important}
 .store-product{background:#fff;border-color:#C9D8CD}
 .store-product:hover{border-color:#84A48B}
 .store-cover.purple{background:#C6B3CA}.store-cover.mint{background:#AECBB8}.store-cover.blue{background:#C1D8DF}.store-cover.green{background:#84A48B}.store-cover.yellow{background:#FBD487}
-.store-tag.free{background:#AECBB8;color:#304F57;border-color:#84A48B}
+.store-tag.free{background:#AECBB8;color:#2869A6;border-color:#84A48B}
 .store-tag.upcoming{background:#F9D0CD;color:#784947}
 .store-input,.store-select{border-color:#88895B}
 .store-choice input{accent-color:#A34B36}
@@ -207,7 +207,7 @@ body,.hero,.store-headline,.store-results{background:#FAF9F5}
 .site-footer,.feature-school{background:#454A32;color:#FAF9F5}
 .site-footer a,.site-footer .brand{color:#FAF9F5}
 .site-footer p,.site-footer .footer-small,.site-footer .footer-label{color:#E8EDDD!important}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline-color:#376574}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline-color:#2869A6}
 @media(max-width:720px){.store-headline{background:linear-gradient(160deg,#FAF9F5 35%,#F9D0CD 100%)}}
 
 /* White canvas · Spring Meadow brand accents */
@@ -216,9 +216,9 @@ body,.site-header,.hero,.store-headline,.store-results,.store-filters,.mineuri-i
 .site-header,.store-headline{border-color:#E7E8E3}
 .store-hero-photo img{border-color:#FFFFFF}
 .site-header .brand-mark,.brand-mark,.site-footer .brand-mark{background-image:url("./mineuri-icon.svg?v=spring-meadow-3")!important}
-.site-header .brand{color:#376574}
-.site-footer,.feature-school{background:#FFFFFF!important;color:#304F57;border-top:1px solid #E7E8E3}
-.site-footer a,.site-footer .brand,.site-footer p,.site-footer .footer-small,.site-footer .footer-label{color:#304F57!important}
+.site-header .brand{color:#2869A6}
+.site-footer,.feature-school{background:#FFFFFF!important;color:#2869A6;border-top:1px solid #E7E8E3}
+.site-footer a,.site-footer .brand,.site-footer p,.site-footer .footer-small,.site-footer .footer-label{color:#2869A6!important}
 .site-footer .footer-small{border-color:#E7E8E3}
 .feature-school .lead,.feature-school .eyebrow{color:#475E60!important}
 
@@ -229,19 +229,19 @@ h1,h2,h3,h4,h5,h6,.display,.brand,.store-product-title,.store-toolbar h2,.course
 h1,h2,h3,.display{font-weight:700;letter-spacing:-.045em}
 .store-headline h1{font-weight:750;letter-spacing:-.055em}
 .store-headline h1 em,.accent{font-style:normal}
-.site-header .brand,.site-footer .brand{font-family:var(--font-title)!important;font-weight:800;font-size:clamp(29px,3vw,38px);letter-spacing:-.075em;gap:0;color:#304F57!important;line-height:1.1}
+.site-header .brand,.site-footer .brand{font-family:var(--font-title)!important;font-weight:800;font-size:clamp(29px,3vw,38px);letter-spacing:-.075em;gap:0;color:#2869A6!important;line-height:1.1}
 .site-header .brand-mark,.site-footer .brand-mark{display:none!important}
 .site-header .brand::after,.site-footer .brand::after{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#C96349;margin-left:4px;align-self:flex-start;margin-top:5px;box-shadow:10px 4px 0 #84A48B,18px 12px 0 #A386A9}
 .site-header .brand,.site-footer .brand{padding-right:25px}
 
 /* Restore the M symbol with Spring Meadow colors; monochrome wordmark */
-.site-header .brand,.site-footer .brand{gap:10px;padding-right:0;color:#304F57!important}
+.site-header .brand,.site-footer .brand{gap:10px;padding-right:0;color:#2869A6!important}
 .site-header .brand::after,.site-footer .brand::after{display:none!important}
 .site-header .brand-mark,.site-footer .brand-mark{display:inline-block!important;background-image:url("./mineuri-icon.svg?v=spring-meadow-5")!important;background-size:contain!important;background-repeat:no-repeat!important;width:42px!important;height:42px!important;flex:0 0 42px!important;border-radius:0!important}
 @media(max-width:720px){.site-header .brand-mark{width:36px!important;height:36px!important;flex-basis:36px!important}}
 
 /* Selected Mineuri logo 01 — responsive horizontal lockup */
-.site-header .brand,.site-footer .brand{gap:9px;font-weight:800;letter-spacing:-.065em;color:#304F57!important}
+.site-header .brand,.site-footer .brand{gap:9px;font-weight:800;letter-spacing:-.065em;color:#2869A6!important}
 .site-header .brand-mark,.site-footer .brand-mark{background-image:url("./mineuri-icon.svg?v=logo-option-1")!important;width:52px!important;height:45px!important;flex:0 0 52px!important}
 @media(max-width:720px){.site-header .brand-mark{width:43px!important;height:37px!important;flex-basis:43px!important}}
 
