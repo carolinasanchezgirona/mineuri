@@ -239,3 +239,8 @@ h1,h2,h3,.display{font-weight:700;letter-spacing:-.045em}
 .site-header .brand::after,.site-footer .brand::after{display:none!important}
 .site-header .brand-mark,.site-footer .brand-mark{display:inline-block!important;background-image:url("./mineuri-icon.svg?v=spring-meadow-5")!important;background-size:contain!important;background-repeat:no-repeat!important;width:42px!important;height:42px!important;flex:0 0 42px!important;border-radius:0!important}
 @media(max-width:720px){.site-header .brand-mark{width:36px!important;height:36px!important;flex-basis:36px!important}}
+
+/* Selected Mineuri logo 01 — responsive horizontal lockup */
+.site-header .brand,.site-footer .brand{gap:9px;font-weight:800;letter-spacing:-.065em;color:#304F57!important}
+.site-header .brand-mark,.site-footer .brand-mark{background-image:url("./mineuri-icon.svg?v=logo-option-1")!important;width:52px!important;height:45px!important;flex:0 0 52px!important}
+@media(max-width:720px){.site-header .brand-mark{width:43px!important;height:37px!important;flex-basis:43px!important}}
