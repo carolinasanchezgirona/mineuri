@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" role="img" aria-labelledby="title desc">
+<title id="title">Mineuri: recursos para activar la mente</title><desc id="desc">Ilustración conceptual de un cerebro multicolor, tarjetas de memoria, atención, lenguaje y planificación, en una composición editorial sobre fondo blanco.</desc>
+<defs>
+<filter id="s" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#294A63" flood-opacity=".09"/></filter>
+<clipPath id="brain"><path d="M480 228C462 198 417 190 389 214C354 208 324 233 323 263C287 280 280 318 300 343C278 378 298 419 334 429C342 462 383 479 416 463C440 486 470 473 480 453C494 477 526 481 546 463C580 479 618 460 626 429C662 416 681 377 660 343C681 312 668 276 637 263C635 233 604 208 571 214C543 190 499 198 480 228Z"/></clipPath>
+</defs>
+<g fill="none" stroke-linecap="round"><path d="M182 319C201 159 410 102 575 155S813 316 767 491" stroke="#E9EDE9" stroke-width="2" stroke-dasharray="5 12"/><path d="M193 447C258 565 476 613 642 540" stroke="#E9EDE9" stroke-width="2" stroke-dasharray="5 12"/></g>
+<circle cx="480" cy="342" r="202" fill="#F6F8F7"/><circle cx="480" cy="342" r="178" fill="#fff"/>
+<g clip-path="url(#brain)">
+<rect x="270" y="180" width="420" height="310" fill="#C1D8DF"/>
+<path d="M273 180H493V329C419 366 363 294 273 341Z" fill="#F38C72"/>
+<path d="M489 180H700V335C637 308 567 359 489 329Z" fill="#FBD487"/>
+<path d="M275 341C369 292 427 369 480 336V490H275Z" fill="#AECBB8"/>
+<path d="M480 336C571 351 610 306 700 333V490H480Z" fill="#C6B3CA"/>
+<circle cx="364" cy="247" r="74" fill="#F9D0CD" opacity=".75"/><circle cx="631" cy="399" r="70" fill="#7BB2BA" opacity=".55"/>
+</g>
+<g fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M480 231V452M322 276C348 272 367 291 366 317M384 220C384 247 412 263 438 255M480 300C455 302 441 321 443 345M299 343C333 329 367 348 374 379M334 429C361 411 389 423 400 445M480 389C454 373 421 386 419 417M637 276C611 272 591 291 592 317M573 220C573 247 547 263 520 255M480 300C505 302 519 321 517 345M660 343C626 329 592 348 585 379M626 429C599 411 570 423 560 445M480 389C506 373 539 386 541 417"/>
+</g>
+<g filter="url(#s)">
+<g transform="translate(104 88) rotate(-9 100 96)"><rect width="204" height="192" rx="24" fill="#fff" stroke="#E5ECE8" stroke-width="2"/><rect x="17" y="17" width="170" height="113" rx="15" fill="#AECBB8"/><g fill="#fff"><rect x="42" y="36" width="47" height="34" rx="7"/><rect x="115" y="36" width="47" height="34" rx="7"/><rect x="42" y="81" width="47" height="34" rx="7"/><rect x="115" y="81" width="47" height="34" rx="7"/></g><g fill="#558E9B"><circle cx="65" cy="53" r="9"/><path d="M138 43l12 20h-24z"/><path d="M65 88l12 20H53z"/><circle cx="138" cy="98" r="9"/></g><text x="22" y="163" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#2869A6">Memoria</text></g>
+<g transform="translate(655 76) rotate(9 99 97)"><rect width="205" height="193" rx="24" fill="#fff" stroke="#E5ECE8" stroke-width="2"/><rect x="17" y="17" width="171" height="114" rx="15" fill="#FBD487"/><g fill="none" stroke="#2869A6" stroke-width="4" stroke-linecap="round"><path d="M51 48l32 27 36-28 34 44-64 18"/><g fill="#fff"><circle cx="51" cy="48" r="11"/><circle cx="83" cy="75" r="11"/><circle cx="119" cy="47" r="11"/><circle cx="153" cy="91" r="11"/><circle cx="89" cy="109" r="11"/></g></g><text x="22" y="164" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#2869A6">Atención</text></g>
+<g transform="translate(102 410) rotate(7 100 96)"><rect width="204" height="192" rx="24" fill="#fff" stroke="#E5ECE8" stroke-width="2"/><rect x="17" y="17" width="170" height="113" rx="15" fill="#C1D8DF"/><g font-family="Arial,sans-serif" font-weight="700" font-size="32" text-anchor="middle"><rect x="35" y="41" width="44" height="61" rx="9" fill="#fff"/><rect x="82" y="41" width="44" height="61" rx="9" fill="#fff"/><rect x="129" y="41" width="44" height="61" rx="9" fill="#fff"/><text x="57" y="83" fill="#2869A6">A</text><text x="104" y="83" fill="#2869A6">B</text><text x="151" y="83" fill="#2869A6">C</text></g><text x="22" y="163" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#2869A6">Lenguaje</text></g>
+<g transform="translate(655 420) rotate(-7 100 96)"><rect width="205" height="192" rx="24" fill="#fff" stroke="#E5ECE8" stroke-width="2"/><rect x="17" y="17" width="171" height="113" rx="15" fill="#F9D0CD"/><g stroke="#A386A9" stroke-width="3" fill="#fff"><rect x="35" y="36" width="37" height="24" rx="6"/><rect x="83" y="36" width="37" height="24" rx="6"/><rect x="131" y="36" width="37" height="24" rx="6"/><rect x="59" y="91" width="37" height="24" rx="6"/><rect x="108" y="91" width="37" height="24" rx="6"/><path d="M53 60v16h96V60M102 60v16M77 76v15m50-15v15" fill="none"/></g><text x="22" y="163" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#2869A6">Planificación</text></g></g>
+<g stroke-linecap="round" stroke-width="8"><path d="M443 116l-5-20" stroke="#F38C72"/><path d="M480 108V84" stroke="#E7C878"/><path d="M517 116l8-20" stroke="#558E9B"/></g>
+<circle cx="347" cy="548" r="8" fill="#A386A9"/><circle cx="613" cy="557" r="6" fill="#F38C72"/><circle cx="592" cy="139" r="7" fill="#AECBB8"/><circle cx="366" cy="147" r="6" fill="#FBD487"/>
+</svg>
