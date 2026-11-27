@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
 /* Mineuri · nueva identidad cromática */
 :root{--paper:#FAF9F5;--white:#fff;--ink:#2869A6;--muted:#475E60;--brand:#A386A9;--brand-dark:#784947;--coral:#F9D0CD;--coral-dark:#784947;--line:#DFE4DA;--sea:#C1D8DF;--olive:#88895B;--peach:#F9D0CD;--navy:#2869A6;--teal:#7BB2BA;--yellow:#E7C878;--forest:#475E60}
@@ -248,3 +249,6 @@ h1,h2,h3,.display{font-weight:700;letter-spacing:-.045em}
 /* Remove inherited app-icon tile shadow and frame; transparent wordmark symbol */
 .brand-mark,.site-header .brand-mark,.site-footer .brand-mark{box-shadow:none!important;background-color:transparent!important;border:0!important;border-radius:0!important;outline:0;padding:0;filter:none!important;background-image:url("./mineuri-icon.svg?v=logo-option-1-transparent")!important}
 .brand-mark::before,.brand-mark::after{display:none!important}
+
+/* Rounded, expressive Mineuri wordmark; independent of site typography */
+.site-header .brand,.site-footer .brand{font-family:"Nunito",Arial,sans-serif!important;font-weight:900;letter-spacing:-.055em;font-size:clamp(30px,3vw,39px);line-height:1.1}
