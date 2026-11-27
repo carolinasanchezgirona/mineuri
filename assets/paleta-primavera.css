@@ -247,7 +247,7 @@ h1,h2,h3,.display{font-weight:700;letter-spacing:-.045em}
 @media(max-width:720px){.site-header .brand-mark{width:43px!important;height:37px!important;flex-basis:43px!important}}
 
 /* Remove inherited app-icon tile shadow and frame; transparent wordmark symbol */
-.brand-mark,.site-header .brand-mark,.site-footer .brand-mark{box-shadow:none!important;background-color:transparent!important;border:0!important;border-radius:0!important;outline:0;padding:0;filter:none!important;background-image:url("./mineuri-icon.svg?v=logo-option-1-transparent")!important}
+.brand-mark,.site-header .brand-mark,.site-footer .brand-mark{box-shadow:none!important;background-color:transparent!important;border:0!important;border-radius:0!important;outline:0;padding:0;filter:none!important;background-image:url("./mineuri-icon.svg?v=logo-option-1-coral")!important}
 .brand-mark::before,.brand-mark::after{display:none!important}
 
 /* Rounded, expressive Mineuri wordmark; independent of site typography */
@@ -257,3 +257,7 @@ h1,h2,h3,.display{font-weight:700;letter-spacing:-.045em}
 .site-header .nav-links a.nav-cta,.site-header .nav-links a.nav-cta[aria-current="page"],.store-hero-actions .action,.store-product .store-product-foot>.store-download-link,.store-detail-dialog .store-download-link,.action:not(.action--light):not(.action--cream){color:#39251F!important}
 .site-header .nav-links a.nav-cta:hover,.store-hero-actions .action:hover,.store-product .store-product-foot>.store-download-link:hover,.store-detail-dialog .store-download-link:hover,.action:not(.action--light):not(.action--cream):hover{color:#39251F!important}
 .store-reset{color:#A74332}
+
+/* Global luminous coral accents; darker coral reserved for readable text. */
+:root{--spring-terracotta:#F38C72;--spring-coral:#F38C72;--brand:#F38C72;--brand-dark:#A74332;--coral:#F38C72;--coral-dark:#A74332}
+.filter:hover,.filter[aria-pressed="true"]{background:#F38C72;border-color:#F38C72;color:#39251F}
